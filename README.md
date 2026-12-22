@@ -52,4 +52,4 @@ python Commando_Collection_Trainer_v3.pyw --path "C:\path\to\Commando Collection
 
 ## Disclaimer
 
-This is a fan-made tool, not affiliated with or endorsed by the game's developers or publisher. Use it at your own risk. Achievements are not guaranteed, and online or leaderboard use is not recommended.
+This is a fan-made tool, not affiliated with or endorsed by the game's developers or publisher.
