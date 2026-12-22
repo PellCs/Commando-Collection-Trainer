@@ -1,5 +1,9 @@
 # Commando Collection Trainer v3
 
+## [⬇ Download CommandoTrainer.exe](https://github.com/PellCs/Commando-Collection-Trainer/releases/latest/download/CommandoTrainer.exe)
+
+Windows only. No Python needed. Download it, close the game, then run it.
+
 An unofficial, offline gameplay trainer for Commando Collection, with a simple window and no extra dependencies.
 
 ## Features
